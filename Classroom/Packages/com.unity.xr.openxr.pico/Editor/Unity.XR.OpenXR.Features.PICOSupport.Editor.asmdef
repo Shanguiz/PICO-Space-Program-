@@ -1,0 +1,21 @@
+{
+    "name": "Unity.XR.OpenXR.Features.PICOSupport.Editor",
+    "rootNamespace": "",
+    "references": [
+        "Unity.XR.OpenXR.Editor",
+        "Unity.XR.OpenXR",
+        "Unity.XR.OpenXR.Features.PICOSupport",
+        "Unity.XR.Management.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

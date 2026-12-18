@@ -1,0 +1,23 @@
+DUSK_APPLY
+started=2026-12-06 20:24:04
+loaded=Assets/Scenes/Classroom_VR_Desktop.unity
+geo beams min=(-5,3.3,-3.8) max=(5,3.5,3.8)
+geo ceiling min=(-5,3.5,-4) max=(5,3.5,4)
+ceiling_normals avg=(0,-1,0) count=4
+ceiling_shader=Universal Render Pipeline/Lit
+geo floor min=(-5,0,-4) max=(5,0,4)
+geo wall min=(-5,0,-4) max=(5,3.5,4)
+geo Ceiling_Lamp_0 min=(-2.825,3.423,0.06) max=(-1.975,3.458,0.34)
+geo Ceiling_Lamp_1 min=(-0.425,3.423,0.06) max=(0.425,3.458,0.34)
+geo Ceiling_Lamp_2 min=(1.975,3.423,0.06) max=(2.825,3.458,0.34)
+geo Sun_Patch_Floor min=(-4.4,0.012,-1.75) max=(4.4,0.012,2.85)
+openings wall_inner_z=3.8 count=2
+opening[0] x=-4.45..-0.55 y=0.95..2.95 (w=3.9 h=2)
+opening[1] x=0.55..4.45 y=0.95..2.95 (w=3.9 h=2)
+main_applied=true main_saved=True main_was_open=False
+desktop_applied=true desktop_saved=True
+preview=Docs/Dusk_Preview_Spawn.png ok=True
+preview=Docs/Dusk_Preview_Window.png ok=True
+preview=Docs/Dusk_Preview_Wide.png ok=True
+preview=Docs/Dusk_Preview_NoShafts.png ok=True
+status=OK

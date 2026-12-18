@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Dusk_Vista
+  m_Shader: {fileID: 4800000, guid: 9ab3c5a517d01b840ae2775834d6d88d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _DuskClouds: 0.55
+    - _DuskExposure: 1
+    - _DuskGlassWash: 0.06
+    - _DuskHaze: 1
+    - _DuskSkyline: 0.7
+    - _DuskSunGlow: 1.6
+    - _DuskSunSize: 0.0009
+    m_Colors:
+    - _DuskGlassTint: {r: 1, g: 0.95, b: 0.88, a: 1}
+    - _DuskHorizon: {r: 1, g: 0.14731899, b: 0.021980947, a: 1}
+    - _DuskMid: {r: 0.07323897, g: 0.027211785, b: 0.08353512, a: 1}
+    - _DuskSilhouette: {r: 0.0015479876, g: 0.0018575852, b: 0.0035010155, a: 1}
+    - _DuskSunColor: {r: 1, g: 0.5704816, b: 0.1788675, a: 1}
+    - _DuskSunDir: {r: 0.6838057, g: 0.0905037, b: 0.7240296, a: 0}
+    - _DuskZenith: {r: 0.0044008493, g: 0.005981059, b: 0.01960665, a: 1}
+  m_BuildTextureStacks: []
